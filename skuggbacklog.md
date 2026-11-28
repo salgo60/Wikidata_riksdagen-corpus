@@ -14,7 +14,9 @@
    * största problemet att inga persistenta identifierare skapats okt 2023 [#269](https://github.com/welfare-state-analytics/riksdagen-corpus/issues/269) det skulle ha skapats dag 0 - min tro digital omognad att jobba med källor och brist på ett ekosystem, vi ser samma brist på ett eget wikidata med KB:s Tidningsarkiv [#133](https://github.com/salgo60/Wikidata_riksdagen-corpus/issues/153)
    * vi ser även att forskarna jobbar i **datasilos** och vekar inte våga ställa krav på varandra. Extremt klantigt är att ett [projekt får pengar för att ange politikers platser i Riksdagen](https://github.com/welfare-state-analytics/riksdagen-corpus/issues/450#issuecomment-1904195910) men gör "egna namn" på vilken politiker man syftar på och sedan går det åt massa resurser att städa skitdatat = en sund organisation ställer tydliga krav på varandra och jobbar ihop känns inte som dom är rädda om våra skattepengar...
 * Regeringskansliet och Domstolsverket har haft sedan 1999 på sig att skapa Rättsinformation beslutat i [SFS 1999:175](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/rattsinformationsforordning-1999175_sfs-1999-175/) men idag 2025 har inget levererats se [dialog med Regeringskansliet 2022](https://github.com/salgo60/LagrummetLight/issues/5) mer [om projektet](https://github.com/salgo60/LagrummetLight)
-
+* Naturvårdsverkets data om Naturreservat [salgo60/Naturreservat-Sverige/issues](https://github.com/salgo60/Naturreservat-Sverige/issues)
+  * [8 år av frågor ingen förbättring](https://naturreservat-sverige-open-data-audit.salgo60.chatgpt.site/atta-ar-av-fragor/?lang=sv)
+  * [design mönster vi saknar](https://naturreservat-sverige-open-data-audit.salgo60.chatgpt.site/arkitektur/?lang=sv) 
 
 
 ## Skuggbackloggar - varför behövs dom?
